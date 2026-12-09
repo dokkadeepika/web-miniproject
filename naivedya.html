@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>NAIVEDYA - A Tradition of Taste</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff8ed;
+    color: #3c201b;
+}
+
+/* HEADER */
+header {
+    background: #581c24;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 30px;
+    color: #f5c46b;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    font-size: 12px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #f5c46b;
+}
+
+/* HOME */
+.home {
+    min-height: 480px;
+    background:
+    linear-gradient(rgba(40,10,10,0.65), rgba(40,10,10,0.65)),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 140px 20px;
+}
+
+.home h1 {
+    font-size: 55px;
+    color: #f5c46b;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.home a {
+    background: #f5c46b;
+    color: #581c24;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.home a:hover {
+    background: white;
+}
+
+/* COMMON SECTIONS */
+section {
+    padding: 55px 7%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    color: #7a2931;
+    margin-bottom: 15px;
+}
+
+.section-text {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #76554a;
+}
+
+/* MENU */
+.menu-category {
+    margin-bottom: 45px;
+}
+
+.menu-category h3 {
+    font-size: 26px;
+    color: #7a2931;
+    border-bottom: 2px solid #d6a64c;
+    padding-bottom: 10px;
+    margin-bottom: 22px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+    padding-bottom: 20px;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.food-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-card h4 {
+    font-size: 19px;
+    margin: 16px 10px 10px;
+    color: #581c24;
+}
+
+.food-card p {
+    color: #76554a;
+    font-size: 14px;
+    padding: 0 12px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #a45b20;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+/* OFFERS */
+.offers {
+    background: #f4e4ce;
+}
+
+.offer-box {
+    background: #581c24;
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.offer-box h3 {
+    color: #f5c46b;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.offer-box p {
+    font-size: 17px;
+    margin: 8px;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* CONTACT */
+.contact {
+    background: #f4e4ce;
+    text-align: center;
+    line-height: 2;
+}
+
+/* FOOTER */
+footer {
+    background: #581c24;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    line-height: 1.8;
+}
+
+footer span {
+    color: #f5c46b;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .home h1 {
+        font-size: 38px;
+    }
+
+    .home p {
+        font-size: 17px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">
+        NAIVEDYA
+        <span>A Tradition of Taste</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#offers">Offers</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <h1>Welcome to NAIVEDYA</h1>
+
+    <p>Experience the Taste of Tradition and Love</p>
+
+    <p>Delicious Food | Quality Ingredients | Happy Moments</p>
+
+    <br><br>
+
+    <a href="#menu">Explore Our Menu</a>
+
+</section>
+
+<!-- MENU -->
+<section id="menu">
+
+    <h2 class="section-title">Our Delicious Menu</h2>
+
+    <p class="section-text">
+        Enjoy our special dishes prepared with love and fresh ingredients.
+    </p>
+
+    <!-- COMBOS AND MEALS -->
+    <div class="menu-category">
+
+        <h3>Combos & Meals</h3>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://static.vecteezy.com/system/resources/previews/071/540/708/non_2x/delicious-indian-paneer-butter-masala-served-in-a-traditional-karahi-with-freshly-baked-garlic-naan-bread-free-photo.jpg"
+                alt="Paneer Butter Masala">
+
+                <h4>Butter Naan + Paneer Butter Masala</h4>
+                <p>Soft naan served with creamy paneer curry.</p>
+                <div class="price">₹199</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://maakadulaar.com/wp-content/uploads/2026/07/a04.jpg"
+                alt="Indian Dal Rice">
+
+                <h4>Dal Rice</h4>
+                <p>Comforting rice served with delicious dal.</p>
+                <div class="price">₹99</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src=" https://www.yellowthyme.com/wp-content/uploads/2019/04/South-indian-curd-rice-08741-819x1024.jpg"
+                alt="Curd Rice">
+
+                <h4>Curd Rice</h4>
+                <p>Fresh and creamy curd rice with seasoning.</p>
+                <div class="price">₹89</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+src="C:\Users\Deepika\Desktop\web tasks\Mutton Biryani 🍖🍚 _ Rich, Aromatic & Royal Indian Feast.jpg"
+                alt="Biryani">
+
+                <h4>Mutton Biryani</h4>
+                <p>Flavorful basmati rice cooked with tender mutton.</p>
+                <div class="price">₹249</div>
+            </div>
+            <div class="food-card">
+                <img class="food-image"
+src="C:\Users\Deepika\Desktop\web tasks\Easy Chicken Biryani 🍗 Homemade & Delicious.jpg"
+                alt="Biryani">
+
+                <h4>chicken Biryani</h4>
+                <p>Flavorful basmati rice cooked with tender chicken.</p>
+                <div class="price">₹249</div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <!-- STARTERS -->
+    <div class="menu-category">
+
+        <h3>Starters</h3>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://www.easycookingwithmolly.com/wp-content/uploads/2021/04/easy-indian-chilli-chicken-recipe-dry.jpg"
+                alt="Chilli Chicken">
+
+                <h4>Chilli Chicken</h4>
+                <p>Spicy chicken tossed with sauces and vegetables.</p>
+                <div class="price">₹179</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src= "https://t4.ftcdn.net/jpg/02/34/93/67/360_F_234936798_Aa5Om0hlMCyW1Fwa49kp8NOwJfbc7ks7.jpg"
+                alt="Chicken Manchurian">
+
+                <h4>Chicken Manchurian</h4>
+                <p>Crispy chicken tossed in Manchurian sauce.</p>
+                <div class="price">₹189</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://sinfullyspicy.com/wp-content/uploads/2025/06/3-1.jpg"
+                alt="Chilli Paneer">
+
+                <h4>Chilli Paneer</h4>
+                <p>Soft paneer cubes with spicy Chinese flavours.</p>
+                <div class="price">₹159</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src= "https://static.vecteezy.com/system/resources/thumbnails/072/219/407/small/juicy-kabab-arranged-on-plate-with-fresh-juicy-salad-and-juicy-lemon-wedges-free-photo.jpg"
+                alt="Chicken Kebab">
+
+                <h4>Chicken Kebab</h4>
+                <p>Juicy and delicious grilled chicken kebabs.</p>
+                <div class="price">₹199</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- VEG SNACKS -->
+    <div class="menu-category">
+
+        <h3>Veg Snacks</h3>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80"
+                alt="Veg Sandwich">
+
+                <h4>Veg Sandwich</h4>
+                <p>Fresh vegetables stuffed between toasted bread.</p>
+                <div class="price">₹79</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80"
+                alt="Paneer Sandwich">
+
+                <h4>Paneer Sandwich</h4>
+                <p>Delicious paneer filling with fresh spices.</p>
+                <div class="price">₹109</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80"
+                alt="Paneer Shawarma">
+
+                <h4>Paneer Shawarma</h4>
+                <p>Spiced paneer wrapped in soft bread.</p>
+                <div class="price">₹129</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- NON VEG SNACKS -->
+    <div class="menu-category">
+
+        <h3>Non-Veg Snacks</h3>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://static.vecteezy.com/system/resources/thumbnails/051/023/405/small/grilled-chicken-club-sandwich-with-mushrooms-and-cheese-isolated-on-wooden-board-side-view-of-fast-food-on-dark-background-photo.jpg"
+                alt="Chicken Sandwich">
+
+                <h4>Chicken Sandwich</h4>
+                <p>Tasty chicken filling with fresh vegetables.</p>
+                <div class="price">₹119</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80"
+                alt="Chicken Shawarma">
+
+                <h4>Chicken Shawarma</h4>
+                <p>Juicy chicken wrapped with creamy sauce.</p>
+                <div class="price">₹149</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- TIFFINS -->
+    <div class="menu-category">
+
+        <h3>Tiffins</h3>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80"
+                alt="Onion Dosa">
+
+                <h4>Onion Dosa</h4>
+                <p>Crispy dosa topped with fresh onions.</p>
+                <div class="price">₹69</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80"
+                alt="Idly">
+
+                <h4>Idly</h4>
+                <p>Soft and fluffy idlies served with chutney.</p>
+                <div class="price">₹49</div>
+            </div>
+
+            <div class="food-card">
+                <img class="food-image"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-21pYWKDKzfEwXTIasDiZlwtrfFMC-G2f1yt6DOhVISg22UEtyhjtx2V9&s=10"
+                alt="Mysore Bonda">
+
+                <h4>Mysore Bonda</h4>
+                <p>Golden fried soft bondas with chutney.</p>
+                <div class="price">₹59</div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- OFFERS -->
+<section class="offers" id="offers">
+
+    <h2 class="section-title">Special Offers</h2>
+
+    <p class="section-text">
+        Enjoy delicious food at special prices!
+    </p>
+
+    <div class="offer-box">
+
+        <h3>NAIVEDYA Special Combo</h3>
+
+        <p>Butter Naan + Paneer Butter Masala</p>
+
+        <p>Enjoy a delicious combo at an affordable price!</p>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2 class="section-title">About NAIVEDYA</h2>
+
+    <div class="about">
+
+        <p>
+            Welcome to NAIVEDYA, a place where taste meets tradition.
+            We believe that good food brings happiness and creates
+            beautiful memories. Our restaurant serves delicious
+            vegetarian and non-vegetarian dishes prepared with
+            quality ingredients, care and love.
+        </p>
+
+        <p>
+            Our goal is to provide every customer with tasty food,
+            friendly service and a wonderful dining experience.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <p>Address: Your Restaurant Address</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Email: naivedya@gmail.com</p>
+    <p>Opening Hours: 9:00 AM - 10:00 PM</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>© 2026 <span>NAIVEDYA</span> - A Tradition of Taste</p>
+
+    <p>Thank You for Visiting Us!</p>
+
+</footer>
+
+</body>
+</html>
+
+
